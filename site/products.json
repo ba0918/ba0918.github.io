@@ -30,15 +30,15 @@
         {
           "repo": "kemi",
           "site": "https://ba0918.github.io/kemi/",
-          "en": "A local browser-based review tool that returns human feedback as structured JSON.",
-          "ja": "人のレビュー結果を構造化 JSON で返す、ブラウザで使うローカルレビューツールです。"
+          "en": "Start a code review with an explanation of what changed and why. Jump to the relevant diff and ask the AI agent follow-up questions without leaving the review.",
+          "ja": "コードレビューは変更の意図をつかむところから。説明から該当する差分に飛び、その場で AI エージェントに聞き返せます。"
         },
         {
           "repo": "shoryo",
           "title": "Shoryo",
           "site": "https://ba0918.github.io/shoryo/",
-          "en": "A local browser tool for LLM-led requirements interviews. Review questions, send answers in rounds and check decisions before the workflow writes a specification.",
-          "ja": "LLM による要件ヒアリングをローカルブラウザで進めるツールです。質問を確認し、回答をラウンドごとに送り、ワークフローが仕様を書く前に決定事項を確認できます。"
+          "en": "Work through requirements with an AI agent. Let it handle routine decisions, ask follow-up questions on the choices that matter, and confirm the result before the spec is written.",
+          "ja": "AI と壁打ちしながら要件を詰める。調べれば決まることは任せて、自分で決めたいことを掘り下げ、仕様を書く前に決まったことを確認できます。"
         }
       ]
     },
